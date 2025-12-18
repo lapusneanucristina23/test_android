@@ -1,0 +1,6 @@
+[
+  {"recipient": Romania ; "amount": 2 ; "fragile": Yes; "shipmentDate": 18.02.2025}
+  {"recipient": France ; "amount": 7 ; "fragile": No; "shipmentDate": 19.02.2025}
+{"recipient": Greece ; "amount": 3 ; "fragile": Yes; "shipmentDate": 15.02.2025}
+  {"recipient": Spain ; "amount": 8 ; "fragile": Yes; "shipmentDate": 14.02.2025}
+]
